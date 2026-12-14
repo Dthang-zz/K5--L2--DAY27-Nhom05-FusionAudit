@@ -1,0 +1,12 @@
+seq,frame,track_id,cam,reviewer,reason,finding
+sequence_01,8,4,cam03,P1,"Xác nhận cờ calib_step trên xe đỗ khi bắt đầu nhảy góc f8","Ở khung nhìn thường thấy khớp (sai số số liệu -18.9 px khó thấy khi thu nhỏ)"
+sequence_01,8,7,cam03,P1,"Xác nhận cờ calib_step trên xe chạy cùng frame f8 để tách calib vs sync","Sau khi phóng to xác nhận hộp t7 lệch sang trái (số liệu -23.6 px; calib_log xoay 0.9 deg từ f8)"
+sequence_01,12,4,cam03,P1,"Kiểm cờ calib_step duy trì sau bước nhảy góc ở f12","Ở khung nhìn thường không thấy lệch rõ (số liệu -16.4 px; cần zoom kỹ vùng mép xe)"
+sequence_01,10,3,cam05,P1,"Xác nhận cờ size_drift từ f10 (l: 4.35 -> 5.44 m)","Đúng: hộp t3 lệch/lố sang phải so với thân xe (số liệu proj_w 189.5 vs det_w 168.7 px)"
+sequence_03,3,3,cam05,P1,"Đối chứng xe đỗ khi kiểm cờ moving_only trên cam05","Khớp hơn hẳn xe chạy t10 (ban đầu thấy hơi lệch phải; số liệu xe đỗ +2.7 px)"
+sequence_03,3,10,cam05,P1,"Xác nhận cờ moving_only trên xe chạy tốc độ cao (12.88 m/s)","Đúng: hộp t10 lệch mạnh khỏi thân xe trên cam05 (dấu hiệu lệch đồng bộ thời gian)"
+sequence_03,6,2,cam03,P1,"Xác nhận cờ yaw_flip (heading jump 180 deg f6-9)","Đúng: cuboid t2 bị lật đầu/đuôi 180 deg trong đoạn f6-9"
+sequence_03,12,4,cam01,P1,"Xác nhận cờ implied_speed 84 m/s f11->12","Đúng: t4 nhảy đổi chỗ sang xe của t6 giữa f11 và f12 (ID swap)"
+sequence_03,12,6,cam01,P1,"Xác nhận cờ implied_speed 84 m/s f11->12 (cặp với t4)","Đúng: t6 nhảy ngược về xe của t4 giữa f11 và f12 (ID swap)"
+sequence_04,5,5,cam05,P1,"Xác nhận cờ size_plausible (l=9.50 m)","Đúng: hộp t5 dài quá khổ gấp đôi thân xe và điểm LiDAR (dài thật 4.77 m)"
+sequence_04,6,90,cam05,P1,"Xác nhận cờ no_support (0 điểm LiDAR f4-11)","Đúng: đối tượng CVAT #11 (track_id=90) là hộp ma không có xe thật ở rìa ngoài"

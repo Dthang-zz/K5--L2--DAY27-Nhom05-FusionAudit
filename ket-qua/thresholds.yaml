@@ -1,0 +1,13 @@
+# Day 27 · ngưỡng của nhóm. Mỗi dòng một lý do lấy từ track_health_0N.csv.
+calib_deg: 0.5          # tiêu chí lô, không đổi
+calib_min_frames: 3     # lý do: ở sequence sạch (seq02) sai số lệch lớn nhất chỉ xuất hiện 1 frame đơn lẻ (f1 cam03/cam05: 4.5 và 4.3 px); 3 frame liên tiếp lọc nhiễu đơn lẻ nhưng vẫn bắt gọn seq01 cam03 (f8-f19: 1.03-1.16 deg) và seq03 cam05 (f0-f9: 6.3-13.8 px)
+moving_px: 6.0          # lý do: ở seq01/02/04 (cam không lệch đồng bộ) chênh lệch xe chạy trừ xe đỗ tối đa 4.5 px (seq02 cam03 f1), trung vị -0.9 đến 1.4 px; ở seq03 cam05 f0-f9 đạt 6.3-13.8 px nên 6.0 px tách rõ đuôi phân bố
+moving_speed_ms: 1.0    # lý do: cả 4 sequence (41 track) tách hai cụm rõ rệt: xe đỗ 0.0-0.75 m/s (25 track) và xe chạy 6.77-13.36 m/s (16 track); 1.0 m/s nằm gọn giữa hai cụm
+size_cv: 0.05           # lý do: trong 41 track có 38 track size_cv=0.0, 2 track bị ID swap ở seq03 là 0.0208 và 0.021, duy nhất seq01 track 3 có size_cv=0.1111; 0.05 nằm giữa cụm bình thường và đuôi lỗi
+yaw_jump_deg: 120       # lý do: 40/41 track có max_yaw_jump_deg=0.0 deg, duy nhất seq03 track 2 nhảy 180.0 deg; 120 deg bắt lật hướng mà không nhạy với đổi hướng thường
+v_max_car_ms: 50        # lý do: vận tốc từng bước bình thường trên seq01-04 tối đa 14.1 m/s (50.8 km/h), trong khi seq03 track 4 và 6 nhảy 84.5 và 84.4 m/s ở f11-f12; 50 m/s (180 km/h) tách hẳn nhiễu/xe nhanh khỏi lỗi ID swap
+no_support_frames: 3    # lý do: 40/41 track luôn có tối thiểu >=336 điểm LiDAR/frame, duy nhất seq04 track 90 có 0 điểm suốt 8 frame liên tiếp (f4-f11); 3 frame liên tiếp tránh báo giả do che khuất thoáng qua
+min_points: 10
+match_gate_px: 120
+car_size_range: {l: [3.0, 6.0], w: [1.4, 2.3], h: [1.2, 2.2]}
+rules_on: [calib_step, moving_only, size_plausible, size_drift, implied_speed, no_support]
