@@ -1,6 +1,6 @@
 # Bảng đúng/sai của bộ kiểm tra · Day 27
 
-> Đã dùng **11 / 30** lượt mở ảnh trên CVAT (Task 107, 108, 109; `reviewer=P1`, chi tiết ở `ket-qua/audit_log.csv`). Mỗi luật đều đã xem toàn bộ cờ báo (tổng `8/8`). AI chỉ được dùng trên số liệu/mã nguồn theo `RULES.md` (không đưa ảnh camera vào AI); học viên tự mở CVAT xác nhận từng cờ.
+> Trước tag `lock-d27`: **11 / 30** lượt mở ảnh trên CVAT (Task 107, 108, 109; `8/8` cờ đúng). Sau tag `lock-d27`: dùng thêm **4 lượt** xác nhận `sequence_05` (Task 110; `3/3` cờ đúng) → tổng **`15 / 30`** lượt (chi tiết trong `ket-qua/audit_log.csv` và `ket-qua/flags_holdout.csv`). AI chỉ được dùng trên số liệu/mã nguồn theo `RULES.md` (không đưa ảnh camera vào AI).
 
 | Luật | Sequence | Cờ báo | Đã xem | Đúng | Sai | Precision (đúng/đã xem) | Ghi chú |
 | --- | --- | ---: | ---: | ---: | ---: | --- | --- |

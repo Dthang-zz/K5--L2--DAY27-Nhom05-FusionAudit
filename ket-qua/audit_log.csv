@@ -10,3 +10,7 @@ sequence_03,12,4,cam01,P1,"Xác nhận cờ implied_speed 84 m/s f11->12","Đún
 sequence_03,12,6,cam01,P1,"Xác nhận cờ implied_speed 84 m/s f11->12 (cặp với t4)","Đúng: t6 nhảy ngược về xe của t4 giữa f11 và f12 (ID swap)"
 sequence_04,5,5,cam05,P1,"Xác nhận cờ size_plausible (l=9.50 m)","Đúng: hộp t5 dài quá khổ gấp đôi thân xe và điểm LiDAR (dài thật 4.77 m)"
 sequence_04,6,90,cam05,P1,"Xác nhận cờ no_support (0 điểm LiDAR f4-11)","Đúng: đối tượng CVAT #11 (track_id=90) là hộp ma không có xe thật ở rìa ngoài"
+sequence_05,12,2,cam01,P1,"Xác nhận cờ calib_step hold-out trên xe đỗ khi chuyển f11->f12","Đúng: lật f11->f12 thấy hộp t2 nhảy lệch sang trái (số liệu -19.1 px; calib_log xoay 0.7 deg)"
+sequence_05,12,8,cam01,P1,"Xác nhận cờ calib_step hold-out trên xe chạy để tách calib vs sync","Đúng: lật f11->f12 thấy hộp t8 nhảy lệch sang trái giống t2 (số liệu -16.5 px)"
+sequence_05,15,3,cam01,P1,"Xác nhận cờ implied_speed 95 m/s hold-out f14->f15","Đúng: t3 nhảy từ xe đỗ sang xe đang chạy của t8 giữa f14 và f15 (ID swap)"
+sequence_05,15,8,cam01,P1,"Xác nhận cờ implied_speed 91 m/s hold-out f14->f15 (cặp với t3)","Đúng: t8 nhảy ngược từ xe đang chạy về xe đỗ của t3 giữa f14 và f15 (ID swap)"
